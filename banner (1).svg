@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380">
+  <defs>
+    <linearGradient id="text" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <radialGradient id="cyan"><stop offset="0" stop-color="#06b6d4" stop-opacity="0.55"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></radialGradient>
+    <radialGradient id="violet"><stop offset="0" stop-color="#8b5cf6" stop-opacity="0.55"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <clipPath id="card"><rect width="1200" height="380" rx="24"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: Consolas, Menlo, monospace; font-size: 18px; }
+    .a { animation: drift 9s ease-in-out infinite alternate; }
+    .b { animation: drift 11s ease-in-out infinite alternate-reverse; }
+    .float { animation: float 5s ease-in-out infinite; }
+    .line { animation: appear 8s infinite; }
+    .l2 { animation-delay: .4s; } .l3 { animation-delay: .8s; } .l4 { animation-delay: 1.2s; }
+    .l5 { animation-delay: 1.6s; } .l6 { animation-delay: 2s; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes drift { from { transform: translate(-60px,-20px); } to { transform: translate(90px,40px); } }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    @keyframes appear { 0% { opacity: .15; } 10%,90% { opacity: 1; } 100% { opacity: .15; } }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="380" fill="#0b1020"/>
+    <circle class="a" cx="180" cy="60" r="300" fill="url(#cyan)"/>
+    <circle class="b" cx="950" cy="330" r="340" fill="url(#violet)"/>
+
+    <g class="sans">
+      <text x="70" y="108" font-size="26" fill="#cbd5e1">👋 Hello, I'm</text>
+      <text x="66" y="185" font-size="68" font-weight="800" fill="url(#text)">Abdurehim Seid</text>
+      <text x="70" y="235" font-size="30" font-weight="600" fill="#f8fafc">Full Stack Web Developer</text>
+      <text x="70" y="275" font-size="20" fill="#94a3b8">I design, build and deploy modern web apps.</text>
+      <rect x="70" y="302" width="210" height="38" rx="19" fill="#052e2b" stroke="#10b981"/>
+      <circle class="cursor" cx="93" cy="321" r="6" fill="#34d399"/>
+      <text x="109" y="327" font-size="17" fill="#a7f3d0">Open to work</text>
+    </g>
+
+    <g class="float">
+      <rect x="690" y="65" width="450" height="255" rx="16" fill="#111827" fill-opacity="0.9" stroke="#334155"/>
+      <circle cx="718" cy="91" r="7" fill="#f87171"/><circle cx="740" cy="91" r="7" fill="#fbbf24"/><circle cx="762" cy="91" r="7" fill="#34d399"/>
+      <g class="mono">
+        <text class="line" x="718" y="137" fill="#c084fc">const <tspan fill="#f8fafc">stack = {</tspan></text>
+        <text class="line l2" x="740" y="168" fill="#7dd3fc">front: <tspan fill="#86efac">"React + Tailwind",</tspan></text>
+        <text class="line l3" x="740" y="199" fill="#7dd3fc">back: <tspan fill="#86efac">"Node + Django",</tspan></text>
+        <text class="line l4" x="740" y="230" fill="#7dd3fc">data: <tspan fill="#86efac">"Postgres + MySQL",</tspan></text>
+        <text class="line l5" x="740" y="261" fill="#7dd3fc">deploy: <tspan fill="#86efac">"Vercel + Render"</tspan></text>
+        <text class="line l6" x="718" y="292" fill="#f8fafc">};<tspan class="cursor" fill="#22d3ee"> ▍</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>
