@@ -1,79 +1,100 @@
-<!-- HEADER -->
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:172554,100:0369A1&height=180&section=header&text=ABDUREHIM%20SEID&fontSize=42&fontColor=FFFFFF&fontAlignY=55&desc=Full-Stack%20Web%20Developer%20%7C%20Software%20Engineering%20Student&descAlignY=75&descSize=17&animation=fadeIn" width="100%"/>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=700&color=00AEEF&center=true&vCenter=true&width=750&lines=Full-Stack+Web+Developer+%F0%9F%92%BB;Software+Engineering+Student+%F0%9F%8E%93;Building+Modern+Web+Applications+%F0%9F%9A%80;Mobile+Unlocker+%F0%9F%94%93" />
-</p>
-
----
-
-## 🧑‍💻 About Me
-
-> **Full-Stack Web Developer** focused on building modern, responsive, and user-friendly applications.
->
-> 🎓 Software Engineering Student
-> 💻 Full-Stack Web Development
-> 🔐 Mobile Unlocking & Software Solutions
-> 🚀 Interested in solving real-world problems through technology
-
----
-
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mysql,git,github,vscode&perline=5" />
-</p>
-
----
-
-## ⚡ Currently
-
 <div align="center">
 
-|     🚀 Building     |       📚 Learning       |        🎯 Focus       |
-| :-----------------: | :---------------------: | :-------------------: |
-| Full-Stack Projects | Modern Web Technologies |  Real-World Solutions |
-|   Web Applications  |  Better Problem Solving | Clean & Scalable Code |
+<img src="./banner (1).svg" width="100%" alt="Abdurehim Seid, Full Stack Web Developer" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+from+Ethiopia;I+build+with+React%2C+Node.js+%26+Express;From+database+design+to+live+deployment;Welcome+to+my+GitHub+%F0%9F%91%8B" alt="typing animation" />
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://abdurehims.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=inspire&logoColor=white)](https://linkedin.com/in/abdurehims)
 
 </div>
 
 ---
 
-## 📊 GitHub Activity
+## 👨‍💻 About Me
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abdurehims&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdurehims&theme=tokyonight&hide_border=true" height="170"/>
-</p>
+I'm **Abdurehim Seid**, a full stack web developer from **Ethiopia** 🇪🇹. I turn ideas into complete web applications, from the interface to the API and the database.
 
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/abdurehims">
-    <img src="https://img.shields.io/badge/GitHub-abdurehims-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://t.me/abunezir">
-    <img src="https://img.shields.io/badge/Telegram-%40abunezir-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/abdurehim-seid/">
-    <img src="https://img.shields.io/badge/LinkedIn-Abdurehim%20Seid-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:abdurehimseidd@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+- 🎨 **Frontend:** responsive interfaces with React and Tailwind CSS
+- ⚙️ **Backend:** APIs with Node.js, Express and Django
+- 🗄️ **Data:** MySQL and PostgreSQL, hosted with Supabase or Neon
+- 🤝 **Open to:** collaboration, freelance work and job opportunities
+- 🌐 **See my work:** [abdurehims.vercel.app](https://abdurehims.vercel.app)
 
 ---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0369A1,100:0F172A&height=100&section=footer&animation=fadeIn" width="100%"/>
-</p>
+## 🛠️ Tech Stack
 
-<p align="center">
-  <b>⚡ Build • Learn • Solve • Repeat ⚡</b>
-</p>
+<div align="center">
+<table>
+<tr>
+<td align="center" width="50%">
+<h3>🎨 Frontend</h3>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=dark" alt="HTML, CSS, JavaScript, React, Tailwind CSS" />
+<br/><br/>
+
+</td>
+<td align="center" width="50%">
+<h3>⚙️ Backend</h3>
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,django&theme=dark" alt="Node.js, Express, Python, Django" />
+<br/><br/>
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<h3>🗄️ Database</h3>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase&theme=dark" alt="MySQL, PostgreSQL, Supabase" />
+<br/><br/>
+<img src="https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logoColor=black" alt="Neon" />
+</td>
+<td align="center" width="50%">
+<h3>🚀 Tools &amp; Deploy</h3>
+<img src="https://skillicons.dev/icons?i=git,github,vercel,figma&theme=dark" alt="Git, GitHub, Vercel, Figma" />
+<br/><br/>
+<img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
+</td>
+</tr>
+</table>
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+[![View my projects](https://img.shields.io/badge/View_my_projects-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://abdurehims.vercel.app)
+
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=abdurehims&theme=radical&hide_border=true&background=0b1020&ring=22d3ee&fire=f472b6&currStreakLabel=a78bfa" width="100%" alt="contribution streak" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abdurehims&theme=tokyonight" width="49%" alt="GitHub stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abdurehims&theme=tokyonight" width="49%" alt="top languages" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abdurehims&theme=tokyonight" width="100%" alt="contribution graph" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 💬 Let's build something together
+
+<img src="https://komarev.com/ghpvc/?username=abdurehims&color=06b6d4&style=flat-square&label=Profile+Views" alt="profile views" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1e3a8a,100:0f172a&height=120&section=footer" width="100%" alt="footer" />
+
+</div>
