@@ -106,45 +106,6 @@ I'm **Abdurehim Seid**, a **Full Stack Web Developer** passionate about turning 
 
 ---
 
-
-<!-- GITHUB ANALYTICS -->
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abdurehims&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdurehims&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=abdurehims&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abdurehims&bg_color=0d1117&color=22d3ee&line=0891b2&point=ffffff&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=abdurehims&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=10" width="100%" />
-
-</div>
-
----
-
 <!-- CONNECT -->
 
 ## 🤝 Let's Connect
