@@ -30,6 +30,7 @@
 ---
 
 <!-- ABOUT ME -->
+##  About me 
 
 I'm **Abdurehim Seid**, a **Full Stack Web Developer** passionate about turning ideas into powerful, modern, and user-friendly digital experiences. I help businesses and individuals bring their ideas to life by building reliable web applications that look great, work smoothly, and solve real-world problems.
 
